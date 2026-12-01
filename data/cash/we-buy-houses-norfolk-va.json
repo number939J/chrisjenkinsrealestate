@@ -40,10 +40,15 @@
   },
   {
    "h2": "Flood Zones and Disclosure for Norfolk Homes",
-   "html": "<p>Many Hampton Roads addresses sit in or near mapped flood hazard areas, so it is worth checking yours before you sell. Virginia’s disclosure statement tells buyers to do their own due diligence on flood zones, and sellers with actual knowledge of a repetitive risk loss structure must disclose it. See the <a href=\"https://www.dpor.virginia.gov/consumers/residential_property_disclosures\" rel=\"noopener nofollow\" target=\"_blank\">DPOR disclosure statement</a> and read <a href=\"/blog/elevation-certificate-flood-insurance-hampton-roads-home-buyers/\">why elevation certificates matter</a>.</p>"
+   "html": "<p>Many Hampton Roads addresses sit in or near mapped flood hazard areas, so it is worth checking yours before you sell. Virginia’s disclosure statement tells buyers to do their own due diligence on flood zones, and sellers with actual knowledge of a repetitive risk loss structure must disclose it. See the <a href=\"https://www.dpor.virginia.gov/consumers/residential_property_disclosures\" rel=\"noopener nofollow\" target=\"_blank\">DPOR disclosure statement</a> and read <a href=\"/blog/elevation-certificate-flood-insurance-hampton-roads-home-buyers/\">why elevation certificates matter</a>.</p><p>For a Norfolk-specific walkthrough, read <a href=\"/sell-flood-zone-house-norfolk-va/\">selling a flood-zone house in Norfolk</a>.</p>"
   }
  ],
  "guides": [
+  {
+   "href": "/sell-flood-zone-house-norfolk-va/",
+   "title": "Selling in a Norfolk Flood Zone",
+   "text": "Check your zone, see what the city publishes and compare listing with a direct sale."
+  },
   {
    "href": "/blog/virginia-residential-property-disclosure-statement-hampton-roads/",
    "title": "Virginia Property Disclosure Statement",
